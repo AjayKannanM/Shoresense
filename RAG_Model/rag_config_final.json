@@ -1,0 +1,18 @@
+{
+    "project": "ShoreSense",
+    "collection_name": "shoresense_knowledge_final",
+    "database_path": "/content/drive/MyDrive/ShoreSense/RAG/chroma_db_final",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "openai/gpt-oss-120b",
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "retrieval_k": 4,
+    "supported_species": {
+        "bottlenose_dolphin": "bottlenose_dolphin__conservation_management__noaa.pdf",
+        "green_turtle": "green_turtle__pacific_faq__noaa.pdf",
+        "hammerhead_shark": "hammerhead__status_review_summary__noaa.pdf",
+        "hawaiian_monk_seal": "monk_seal__species_fact_sheet__noaa.pdf",
+        "north_atlantic_right_whale": "right_whale__how_you_can_help__noaa.pdf",
+        "whale_shark": "whale_shark__conservation_project__wti.pdf"
+    }
+}

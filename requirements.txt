@@ -1,0 +1,36 @@
+# Streamlit application
+streamlit
+python-dotenv
+
+# Computer Vision - YOLO
+ultralytics
+torch
+torchvision
+opencv-python-headless
+Pillow
+PyYAML
+
+# Data processing and visualization
+numpy
+pandas
+matplotlib
+seaborn
+
+# NLP - Machine Learning
+scikit-learn
+joblib
+
+# RAG - LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+
+# Vector database and embeddings
+chromadb
+sentence-transformers
+transformers
+pypdf

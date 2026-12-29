@@ -1,0 +1,18 @@
+{
+    "project": "ShoreSense",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimensions": 384,
+    "vector_database": "ChromaDB",
+    "collection_name": "shoresense_knowledge",
+    "total_pdf_documents": 9,
+    "total_text_chunks": 89,
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "llm_provider": "Groq",
+    "llm_model": "openai/gpt-oss-120b",
+    "retrieval_top_k": 4,
+    "source_citations": true,
+    "out_of_scope_refusal": true,
+    "safety_instructions": true,
+    "regional_awareness": true
+}

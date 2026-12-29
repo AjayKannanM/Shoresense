@@ -1,0 +1,12 @@
+path: /content/drive/MyDrive/ShoreSense/ComputerVision
+train: train_data/train/images
+val: val_data/val/images
+test: test_data/test/images
+nc: 6
+names:
+- bottlenose_dolphin
+- green_turtle
+- hammerhead_shark
+- hawaiian_monk_seal
+- north_atlantic_right_whale
+- whale_shark

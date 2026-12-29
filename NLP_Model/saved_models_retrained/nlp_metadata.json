@@ -1,0 +1,42 @@
+{
+    "model_type": "Logistic Regression",
+    "vectorizer": "TF-IDF",
+    "target_columns": [
+        "species",
+        "condition",
+        "gear",
+        "urgency"
+    ],
+    "original_training_records": 1500,
+    "training_samples": 1200,
+    "validation_samples": 300,
+    "test_samples": 30,
+    "split_ratio": "80:20",
+    "random_state": 42,
+    "validation_results": {
+        "species": {
+            "accuracy": 0.9933333333333333,
+            "macro_precision": 0.9902210884353743,
+            "macro_recall": 0.9897959183673469,
+            "macro_f1": 0.9899723491171992
+        },
+        "condition": {
+            "accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0
+        },
+        "gear": {
+            "accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0
+        },
+        "urgency": {
+            "accuracy": 0.93,
+            "macro_precision": 0.9140614189397364,
+            "macro_recall": 0.9389724882200943,
+            "macro_f1": 0.9247979139504564
+        }
+    }
+}
