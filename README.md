@@ -158,28 +158,6 @@ streamlit run app.py
 
 The application will open in your web browser.
 
-## 📊 Model Performance
-
-### Computer Vision – YOLOv8n
-
-| Metric | Validation | Test |
-|---|---:|---:|
-| Precision | 92.1% | 94.8% |
-| Recall | 85.8% | 90.0% |
-| mAP@50 | 92.6% | 95.7% |
-| mAP@50-95 | 70.4% | 73.6% |
-
-### NLP – Logistic Regression
-
-| Prediction Target | Accuracy | Macro F1-score |
-|---|---:|---:|
-| Species | 99.3% | 99.0% |
-| Condition | 100% | 100% |
-| Fishing Gear | 100% | 100% |
-| Urgency | 93.0% | 92.5% |
-
-*Note: These are the recorded validation results. Performance on real-world marine incident reports and images may differ. The NLP dataset is synthetic, so its validation scores should not be interpreted as proof of equivalent real-world accuracy.*
-
 ## 📚 RAG Knowledge Base
 
 The RAG module uses marine conservation and wildlife guidance documents covering the supported species and general marine wildlife safety.
